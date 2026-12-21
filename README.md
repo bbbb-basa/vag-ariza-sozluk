@@ -4,7 +4,7 @@ VAG (Volkswagen, Audi, Seat, Skoda) araçlar için OBD-II arıza kodu (DTC) söz
 
 ## Dosya yapısı
 
-- `kodlar`: kod → başlık. 351 kodun başlığı Türkçe, diğerleri İngilizce.
+- `kodlar`: kod → başlık. 971 kodun başlığı Türkçe, diğerleri İngilizce.
 - `kaynaklar`: varsayılan kaynaktan farklı olan kodların kaynağı ve doğrulama durumu.
 - `varsayilan_kaynak`: `kaynaklar` içinde olmayan kodların kaynağı.
 - `surum`: veri sürümü.
@@ -21,6 +21,7 @@ Hiçbir kayıt resmi bir üretici veya SAE belgesiyle karşılaştırılmadı (`
 
 ## Sürüm geçmişi
 
+- **6**: Sürüm 5'te eklenen 620 kodun başlıkları Türkçeye çevrildi (Türkçe başlıklı kod sayısı 351'den 971'e çıktı).
 - **5**: 528 VW P1xxx kodu ve 92 B3Axx kodu eklendi (toplam 10.153). OBDex'in güncel sürümünde yeni kod yoktu.
 
 ## Lisans notu
